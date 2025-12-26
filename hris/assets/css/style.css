@@ -1,0 +1,32 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  position: fixed;
+  background: #1f2937;
+  color: white;
+}
+
+.sidebar a {
+  color: #d1d5db;
+  text-decoration: none;
+  display: block;
+  padding: 12px 20px;
+}
+
+.sidebar a:hover {
+  background: #374151;
+  color: white;
+}
+
+.content {
+  margin-left: 240px;
+  padding: 25px;
+}
+
+.card {
+  border-radius: 12px;
+}
